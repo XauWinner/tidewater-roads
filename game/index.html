@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewater Roads — drive the seabed, sail the street</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2314606e'/%3E%3Cpath d='M4 20 Q10 14 16 20 T28 20' stroke='%23f2b705' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #0b2e3a; overflow: hidden; }
+  #sea { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback { color: #f3e9d2; font-family: Georgia, serif; padding: 2em; }
+</style>
+</head>
+<body>
+<canvas id="sea" width="1280" height="720"></canvas>
+<noscript><p id="fallback">Tidewater Roads needs JavaScript: the road is only a road twice a day.</p></noscript>
+<!-- Classic scripts in dependency order, no ES modules: double-click
+     this file offline (file://) and the world opens — no server, no
+     install, no network. Each src file shares its declarations as
+     globals with the next, exactly as the modules once imported them. -->
+<script src="./src/tide-clock.js"></script>
+<script src="./src/district-flood.js"></script>
+<script src="./src/crossing-routes.js"></script>
+<script src="./src/delivery-market.js"></script>
+<script src="./src/vehicle-amphibious.js"></script>
+<script src="./src/render-world.js"></script>
+<script src="./src/render-hud-map.js"></script>
+<script src="./src/staged-shots.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
